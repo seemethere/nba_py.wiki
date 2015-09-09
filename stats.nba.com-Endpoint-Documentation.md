@@ -11,11 +11,11 @@ endpoint and have been verified to work.
 
 Usage:
 
-    https://stats.nba.com/stats/{endpoint}/?{params}
+    stats.nba.com/stats/{endpoint}/?{params}
 
 Example:
 
-    https://stats.nba.com/stats/scoreboard/?GameDate=02/14/2015&LeagueID=00&DayOffset=0
+    stats.nba.com/stats/scoreboard/?GameDate=02/14/2015&LeagueID=00&DayOffset=0
 
 ## allstarballotpredictor:
 #### Parameters:
