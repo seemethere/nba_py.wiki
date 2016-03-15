@@ -1325,8 +1325,8 @@ Example:
 # Parameters
 
 ## LeagueID
-### NBA: 00
-### ABA: 01
+**NBA: 00**
+**ABA: 01**
 
 ## TeamID
 ### Current Teams
@@ -1362,7 +1362,7 @@ Example:
  * Washington Wizards:     1610612764
 
 ## Season:
-### Format: NNNN-NN (eg. 1995-96)
+**Format: NNNN-NN (eg. 1995-96)**
 
 ## SeasonType:
-### One of: "Regular Season", "Pre Season", "Playoffs", "All-Star", "All Star", "Preseason"
+**One of: "Regular Season", "Pre Season", "Playoffs", "All-Star", "All Star", "Preseason"**
