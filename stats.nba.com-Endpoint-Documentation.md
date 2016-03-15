@@ -1325,11 +1325,11 @@ Example:
 # Parameters
 
 ## LeagueID
-* NBA: 00
-* ABA: 01
+### NBA: 00
+### ABA: 01
 
 ## TeamID
-### Current
+### Current Teams
  * Atlanta Hawks:          1610612737
  * Boston Celtics:         1610612738
  * Brooklyn Nets:          1610612751
@@ -1360,3 +1360,9 @@ Example:
  * Toronto Raptors:        1610612761
  * Utah Jazz:              1610612762
  * Washington Wizards:     1610612764
+
+## Season:
+### Format: NNNN-NN (eg. 1995-96)
+
+## SeasonType:
+### One of: "Regular Season", "Pre Season", "Playoffs", "All-Star", "All Star", "Preseason"
