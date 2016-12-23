@@ -916,6 +916,7 @@ Example:
   * Period
   * LastNGames
   * ContextMeasure
+  * PlayerPosition
 
 ## shotchartlineupdetail:
 #### Parameters:
