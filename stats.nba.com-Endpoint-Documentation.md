@@ -1368,7 +1368,7 @@ Example:
 **Format: NNNN-NN (eg. 1995-96)**
 
 ## Game ID:
-**Format: 002"YY""Game Number" (eg. 0021700001, 2017's Season First Game)**
+**Format: 002"YY-1""Game Number" (eg. 0021600001, 2017 Season First Game)**
 
 ## SeasonType:
 **One of: "Regular Season", "Pre Season", "Playoffs", "All-Star", "All Star", "Preseason"**
