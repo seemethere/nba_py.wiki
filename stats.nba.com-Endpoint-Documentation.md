@@ -31,24 +31,6 @@ Example:
   * EastPlayer4
   * EastPlayer5
 
-## boxscore:
-#### Parameters:
-  * GameID
-  * StartPeriod
-  * EndPeriod
-  * StartRange
-  * EndRange
-  * RangeType
-
-## boxscoreadvanced:
-#### Parameters:
-  * GameID
-  * StartPeriod
-  * EndPeriod
-  * StartRange
-  * EndRange
-  * RangeType
-
 ## boxscoreadvancedv2:
 #### Parameters:
   * GameID
@@ -58,25 +40,7 @@ Example:
   * EndRange
   * RangeType
 
-## boxscorefourfactors:
-#### Parameters:
-  * GameID
-  * StartPeriod
-  * EndPeriod
-  * StartRange
-  * EndRange
-  * RangeType
-
 ## boxscorefourfactorsv2:
-#### Parameters:
-  * GameID
-  * StartPeriod
-  * EndPeriod
-  * StartRange
-  * EndRange
-  * RangeType
-
-## boxscoremisc:
 #### Parameters:
   * GameID
   * StartPeriod
@@ -98,15 +62,6 @@ Example:
 #### Parameters:
   * GameID
 
-## boxscorescoring:
-#### Parameters:
-  * GameID
-  * StartPeriod
-  * EndPeriod
-  * StartRange
-  * EndRange
-  * RangeType
-
 ## boxscorescoringv2:
 #### Parameters:
   * GameID
@@ -121,15 +76,6 @@ Example:
   * GameID
 
 ## boxscoretraditionalv2:
-#### Parameters:
-  * GameID
-  * StartPeriod
-  * EndPeriod
-  * StartRange
-  * EndRange
-  * RangeType
-
-## boxscoreusage:
 #### Parameters:
   * GameID
   * StartPeriod
