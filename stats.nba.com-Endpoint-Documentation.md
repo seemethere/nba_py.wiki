@@ -678,25 +678,6 @@ Example:
   * Period
   * LastNGames
 
-## playerdashptreboundlogs:
-#### Parameters:
-  * Season
-  * SeasonType
-  * PlayerID
-  * TeamID
-  * Outcome
-  * Location
-  * Month
-  * SeasonSegment
-  * DateFrom
-  * DateTo
-  * OpponentTeamID
-  * VsConference
-  * VsDivision
-  * GameSegment
-  * Period
-  * LastNGames
-
 ## playerdashptshotdefend:
 #### Parameters:
   * PerMode
@@ -716,14 +697,6 @@ Example:
   * GameSegment
   * Period
   * LastNGames
-
-## playerdashptshotlog:
-#### Parameters:
-  * LeagueID
-  * Season
-  * SeasonType
-  * PlayerID
-  * TeamID
 
 ## playerdashptshots:
 #### Parameters:
@@ -1159,10 +1132,10 @@ Example:
 
 ## teaminfocommon:
 #### Parameters:
-  * Season
   * TeamID
-  * LeagueID
+  * Season
   * SeasonType
+  * LeagueID
 
 ## teamplayerdashboard:
 #### Parameters:
