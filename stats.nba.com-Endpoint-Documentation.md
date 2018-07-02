@@ -1291,3 +1291,6 @@ Example:
 
 ## SeasonType:
 **One of: "Regular Season", "Pre Season", "Playoffs", "All-Star", "All Star", "Preseason"**
+
+##PerMode
+**(Totals)|(PerGame)|(Per36)**
