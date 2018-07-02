@@ -1293,4 +1293,7 @@ Example:
 **One of: "Regular Season", "Pre Season", "Playoffs", "All-Star", "All Star", "Preseason"**
 
 ## PerMode
-**(Totals)|(PerGame)|(Per36)**
+**"Totals", "PerGame", "Per36"**
+
+## Scope
+One of: "RS", "S", "Rookies"
