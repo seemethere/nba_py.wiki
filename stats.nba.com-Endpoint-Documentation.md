@@ -1231,7 +1231,7 @@ Example:
   * LastNGames
 
 ## teamyearbyyearstats:
-#### Parameters:
+#### c:
   * LeagueID
   * SeasonType
   * PerMode
@@ -1292,5 +1292,5 @@ Example:
 ## SeasonType:
 **One of: "Regular Season", "Pre Season", "Playoffs", "All-Star", "All Star", "Preseason"**
 
-##PerMode
+## PerMode
 **(Totals)|(PerGame)|(Per36)**
