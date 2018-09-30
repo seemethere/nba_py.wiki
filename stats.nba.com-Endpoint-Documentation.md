@@ -1231,7 +1231,7 @@ Example:
   * LastNGames
 
 ## teamyearbyyearstats:
-#### c:
+#### Parameters:
   * LeagueID
   * SeasonType
   * PerMode
